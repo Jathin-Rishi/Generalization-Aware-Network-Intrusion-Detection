@@ -1,0 +1,57 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local environment files
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Jupyter / IPython temporary files
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local logs and temporary outputs
+*.log
+logs/
+tmp/
+temp/
+
+# Raw datasets and packet captures (do not commit source datasets)
+data/raw/
+datasets/raw/
+raw_data/
+MachineLearningCSV.zip
+*.pcap
+*.pcapng
+
+# Local model checkpoints / serialized training artifacts
+artifacts/models/
+models/checkpoints/
+checkpoints/
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Local experiment caches (keep tracked results/ CSVs and figures)
+.cache/
+cache/
