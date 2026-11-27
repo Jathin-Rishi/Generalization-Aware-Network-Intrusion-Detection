@@ -1,0 +1,15 @@
+# Python dependencies imported by the GAD-IDS research notebook.
+# The notebook is designed for Google Colab; google.colab and Google Drive
+# integration are provided by the Colab runtime and are not installed here.
+
+numpy
+pandas
+scikit-learn
+joblib
+pyarrow
+tensorflow
+matplotlib
+scipy
+xgboost
+lightgbm
+ipython
