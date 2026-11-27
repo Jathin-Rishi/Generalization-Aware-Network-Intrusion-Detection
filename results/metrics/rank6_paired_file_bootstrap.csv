@@ -1,0 +1,7 @@
+Metric_Delta_GAD_vs_RF,Mean,CI_95_Lower,CI_95_Upper,Interpretation
+FPR reduction (percentage points),1.0552,0.6793,1.3523,Excludes zero
+F1 delta (percentage points),-2.8884,-9.1310,0.7527,Crosses zero
+MCC delta,-0.02634,-0.10052,0.01544,Crosses zero
+Recall delta (percentage points),-5.5284,-13.8953,-0.6581,Below zero
+ROC-AUC delta,-0.00075,-0.00245,0.00090,Crosses zero
+PR-AUC delta,0.00060,-0.00222,0.00335,Crosses zero

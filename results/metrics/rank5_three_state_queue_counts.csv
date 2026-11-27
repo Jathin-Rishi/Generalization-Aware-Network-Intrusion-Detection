@@ -1,0 +1,8 @@
+Queue_Category,Flows
+Confirmed attacks,272414
+Reviewed attacks,634649
+Reviewed benign flows,1347350
+Benign auto-clear,3976288
+Attack false negatives,423461
+Confirmed false positives,5370
+Total review alerts,1981999

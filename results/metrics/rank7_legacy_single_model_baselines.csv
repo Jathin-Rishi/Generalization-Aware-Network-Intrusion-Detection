@@ -1,0 +1,4 @@
+Model,Accuracy_pct,Balanced_Accuracy_pct,Precision_pct,Recall_pct,F1_pct,FPR_pct,MCC,ROC_AUC,PR_AUC
+Logistic Regression,76.80,48.68,9.31,1.84,3.08,4.48,-0.0542,0.5897,0.2666
+Decision Tree,75.13,53.23,28.89,16.74,21.20,10.29,0.0806,0.5194,0.2357
+Random Forest,80.75,60.38,53.72,26.46,35.45,5.69,0.2788,0.8057,0.5833

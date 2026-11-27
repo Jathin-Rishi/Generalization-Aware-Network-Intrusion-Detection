@@ -1,0 +1,8 @@
+Attack_Family,Attack_or_Review_Recall_pct
+Bot,98.95
+DDoS-LOIC-HTTP,93.35
+DDoS-HOIC,82.34
+DoS-Hulk,0.44
+SSH-Bruteforce,0.066
+SlowHTTPTest,0.00
+FTP-BruteForce,0.00

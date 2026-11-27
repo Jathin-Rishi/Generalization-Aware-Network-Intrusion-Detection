@@ -1,0 +1,21 @@
+File,Model,Samples,Recall,FPR,F1,MCC,ROC-AUC,PR-AUC
+Botnet-Friday-02-03-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,771587,0.6462%,6.9055%,0.9896%,-0.105053,0.867415,0.421643
+Botnet-Friday-02-03-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,771587,0.7161%,7.0268%,1.0916%,-0.104962,0.903977,0.498671
+Bruteforce-Wednesday-14-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,619346,0.2763%,2.3911%,0.4863%,-0.05332,0.8726,0.370141
+Bruteforce-Wednesday-14-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,619346,0.2593%,2.4827%,0.4544%,-0.055089,0.835588,0.316928
+DDoS1-Tuesday-20-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,954846,50.0939%,2.1909%,66.1135%,0.506612,0.981112,0.983075
+DDoS1-Tuesday-20-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,954846,95.5214%,2.2923%,96.9597%,0.925842,0.981325,0.984046
+DDoS2-Wednesday-21-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,561396,0.0454%,0.1067%,0.0905%,-0.010099,0.447401,0.436599
+DDoS2-Wednesday-21-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,561396,0.8978%,0.1056%,1.7764%,0.061015,0.373139,0.355033
+DoS1-Thursday-15-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,794812,88.7847%,2.9404%,76.7406%,0.75716,0.970328,0.86408
+DoS1-Thursday-15-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,794812,88.4359%,3.0690%,75.9422%,0.749048,0.961296,0.817564
+DoS2-Friday-16-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,591873,2.8750%,0.0661%,5.5782%,0.139605,0.277458,0.303465
+DoS2-Friday-16-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,591873,2.8715%,0.0696%,5.5711%,0.139086,0.312807,0.325546
+Infil1-Wednesday-28-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,456873,2.4110%,2.8467%,3.9330%,-0.008702,0.478375,0.118163
+Infil1-Wednesday-28-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,456873,3.1728%,3.1946%,5.0428%,-0.000409,0.473926,0.116544
+Infil2-Thursday-01-03-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,249170,3.4868%,5.9027%,5.7494%,-0.046624,0.485722,0.241771
+Infil2-Thursday-01-03-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,249170,4.9650%,5.9855%,8.0718%,-0.018984,0.483789,0.24049
+Web1-Thursday-22-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,830224,34.3109%,11.1763%,0.2511%,0.014872,0.743842,0.057789
+Web1-Thursday-22-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,830224,36.6569%,11.2630%,0.2661%,0.016269,0.733833,0.076691
+Web2-Friday-23-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Five-Fold Random Forest,829405,54.7135%,11.8241%,0.5989%,0.033878,0.815142,0.082241
+Web2-Friday-23-02-2018_TrafficForML_CICFlowMeter_76F_clean.parquet,Learned RF+OCSVM+AE Fusion,829405,56.7468%,11.9009%,0.6171%,0.035323,0.803524,0.114964

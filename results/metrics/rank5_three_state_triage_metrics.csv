@@ -1,0 +1,6 @@
+System,Confirmed_Attack_Recall_pct,Attack_or_Review_Recall_pct,Combined_Alert_FPR_pct,Review_Precision_pct
+RF,20.47,20.47,0.10,
+RF + OCSVM,22.54,24.46,19.39,2.45
+RF + AE,22.54,70.21,25.53,32.06
+GAD + OCSVM,26.46,51.36,27.59,22.12
+Complete GAD,20.47,68.17,25.38,32.02

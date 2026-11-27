@@ -1,0 +1,4 @@
+Artifact,Original filename,Original Google Drive size (bytes),Final research-readiness audit,Notebook source,Bundle representation
+V1 overall external metrics,gad_ids_cicids2018_external_overall_v1.csv,642,PASS,Cell 400 audit; Cell 219 displayed external-results table,CSV reconstructed from embedded notebook table output
+V1 per-file external metrics,gad_ids_cicids2018_external_per_file_v1.csv,7257,PASS,Cell 400 audit; Cell 219 displayed per-file table,CSV reconstructed from embedded notebook table output
+V1 attack-family metrics,gad_ids_cicids2018_external_attack_family_v1.csv,1514,PASS,Cell 400 audit; Cell 219 displayed attack-family table,CSV reconstructed from embedded notebook table output
